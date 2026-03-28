@@ -1,0 +1,153 @@
+Artificial intelligence is the simulation of human intelligence processes by computer systems.
+Machine learning is a subset of AI that enables systems to learn from data without being explicitly programmed.
+Deep learning uses neural networks with many layers to model complex patterns in data.
+Neural networks are computing systems inspired by biological neural networks in the human brain.
+A transformer is a deep learning model architecture that uses self-attention mechanisms to process sequences.
+The attention mechanism allows models to focus on relevant parts of the input when producing output.
+Language models are trained to predict the next word in a sequence given the previous words.
+GPT stands for Generative Pre-trained Transformer, a type of large language model developed by OpenAI.
+Reinforcement learning trains agents to make decisions by rewarding desired behaviors and penalizing unwanted ones.
+A reward function defines the goal of a reinforcement learning agent.
+The agent observes state, takes action, receives reward, and transitions to a new state in an RL environment.
+Supervised learning uses labeled data to train models to predict outputs from inputs.
+Unsupervised learning finds patterns in unlabeled data without predefined categories.
+Semi-supervised learning combines small amounts of labeled data with large amounts of unlabeled data.
+Transfer learning is the process of using a model trained on one task as the starting point for a different task.
+Fine-tuning adjusts a pretrained model's parameters for a specific downstream task.
+LoRA stands for Low-Rank Adaptation, a technique to fine-tune large models with fewer parameters.
+Embeddings are dense vector representations that capture semantic meaning of data.
+A vector database stores embeddings and enables fast similarity search.
+FAISS stands for Facebook AI Similarity Search, an efficient library for similarity search and clustering.
+Tokenization is the process of breaking text into smaller units called tokens.
+A vocabulary is the set of all unique tokens a language model knows.
+The context window is the maximum number of tokens a model can process at once.
+Backpropagation is the algorithm used to train neural networks by computing gradients.
+Gradient descent optimizes model parameters by moving in the direction of steepest descent of the loss function.
+Stochastic gradient descent updates parameters using a random subset of training data at each step.
+Adam optimizer adapts learning rates for each parameter using estimates of first and second moments of gradients.
+Overfitting occurs when a model learns the training data too well and fails to generalize to new data.
+Regularization techniques like dropout and weight decay help prevent overfitting.
+Dropout randomly sets a fraction of neurons to zero during training to prevent co-adaptation.
+Batch normalization normalizes the inputs of each layer to improve training stability and speed.
+Layer normalization normalizes across the features of a single training example.
+Convolution is a mathematical operation used in CNNs to extract local patterns from data.
+A convolutional neural network processes grid-like data such as images using convolutional layers.
+Recurrent neural networks process sequential data by maintaining hidden state across time steps.
+Long short-term memory networks are a type of RNN designed to learn long-range dependencies.
+The vanishing gradient problem occurs when gradients become very small during backpropagation through many layers.
+Residual connections allow gradients to flow directly through skip connections in deep networks.
+A perceptron is the simplest type of neural network with a single layer of weights.
+An activation function introduces nonlinearity into a neural network, enabling it to learn complex patterns.
+ReLU stands for Rectified Linear Unit, a widely used activation function that outputs max(0, x).
+The softmax function converts a vector of values into a probability distribution.
+Cross-entropy loss measures the difference between predicted and actual probability distributions.
+Mean squared error is a common loss function for regression tasks.
+Precision measures the fraction of positive predictions that are actually positive.
+Recall measures the fraction of actual positives that are correctly predicted.
+F1 score is the harmonic mean of precision and recall.
+The ROC curve plots true positive rate against false positive rate at various thresholds.
+AUC stands for Area Under the Curve and measures the overall performance of a classifier.
+Feature engineering is the process of using domain knowledge to extract useful features from raw data.
+Principal component analysis reduces dimensionality by finding directions of maximum variance.
+Clustering algorithms group similar data points together without labeled examples.
+K-means clustering assigns data points to k clusters based on distance to cluster centroids.
+Decision trees are non-parametric models that learn hierarchical decision rules from data.
+Random forests combine multiple decision trees to improve prediction accuracy and reduce overfitting.
+Gradient boosting builds an ensemble of weak learners sequentially to reduce prediction errors.
+Support vector machines find the hyperplane that best separates different classes of data.
+Naive Bayes applies Bayes theorem with the assumption that features are conditionally independent.
+Logistic regression models the probability of a binary outcome using a logistic function.
+Linear regression models the relationship between variables by fitting a linear equation.
+Natural language processing enables computers to understand and generate human language.
+Named entity recognition identifies and classifies entities like names, places, and organizations in text.
+Sentiment analysis determines the emotional tone or opinion expressed in text.
+Machine translation converts text from one language to another using AI models.
+Question answering systems retrieve or generate answers to natural language questions.
+Text summarization condenses longer documents into shorter summaries while preserving key information.
+Image recognition identifies objects, people, and scenes in digital images.
+Object detection locates and classifies multiple objects within an image.
+Semantic segmentation assigns a class label to every pixel in an image.
+Generative adversarial networks consist of a generator and discriminator trained adversarially.
+Variational autoencoders learn compressed latent representations of data for generation.
+Diffusion models generate high-quality images by learning to reverse a denoising process.
+Stable diffusion is an open-source image generation model based on latent diffusion.
+CLIP connects images and text by training on image-text pairs to understand visual concepts.
+Whisper is an automatic speech recognition model developed by OpenAI.
+Prompt engineering is the practice of designing effective inputs to guide AI model outputs.
+Chain of thought reasoning prompts models to show step-by-step problem solving.
+ReAct combines reasoning traces and actions to solve complex tasks with language models.
+An AI agent is a system that perceives its environment and takes actions to achieve goals.
+Tool use allows AI agents to call external functions to gather information or perform tasks.
+Memory allows AI agents to retain information across interactions and improve over time.
+Planning enables AI agents to decompose complex goals into manageable subtasks.
+An AGI or artificial general intelligence would be able to perform any intellectual task a human can.
+Current AI systems are narrow AI optimized for specific tasks rather than general intelligence.
+Scaling laws describe how model performance improves with more parameters, data, and compute.
+Emergent capabilities are abilities that appear in large models but not in smaller versions.
+Constitutional AI is a technique for training helpful, harmless, and honest AI assistants.
+RLHF stands for reinforcement learning from human feedback, used to align language models.
+Alignment research aims to ensure AI systems pursue goals beneficial to humanity.
+Safety and robustness are critical properties for deploying AI systems in high-stakes environments.
+Bias in AI systems can arise from skewed training data or flawed modeling assumptions.
+Explainability refers to the ability to understand and interpret the decisions made by AI models.
+Federated learning trains models across decentralized devices while keeping data local.
+Edge AI deploys machine learning models directly on devices rather than in the cloud.
+Quantization reduces model size and inference time by using lower precision arithmetic.
+Pruning removes unnecessary connections from a neural network to reduce its size.
+Knowledge distillation trains a smaller student model to mimic the behavior of a larger teacher model.
+Continual learning enables models to learn new tasks without forgetting previous knowledge.
+Few-shot learning enables models to learn from very few examples of a new task.
+Zero-shot learning allows models to generalize to tasks they have never seen during training.
+Meta-learning trains models to quickly adapt to new tasks using experience from many past tasks.
+Multimodal AI integrates information from multiple modalities like text, images, audio, and video.
+The Turing test proposes that a machine exhibits human-like intelligence if it can converse indistinguishably from a human.
+Cybersecurity involves protecting computer systems and networks from digital attacks and unauthorized access.
+A penetration test simulates a cyberattack to identify vulnerabilities in a system.
+SQL injection is a code injection attack that manipulates database queries through malicious input.
+Cross-site scripting allows attackers to inject malicious scripts into web pages viewed by users.
+A firewall monitors and controls network traffic based on predetermined security rules.
+Encryption converts plaintext into ciphertext to protect data from unauthorized access.
+Public key cryptography uses a pair of keys for secure communication without sharing a secret key.
+A hash function maps data of any size to a fixed-size output and is used for data integrity verification.
+Zero-day vulnerabilities are flaws in software that are unknown to the vendor and have no patches.
+Social engineering manipulates people into revealing confidential information or taking harmful actions.
+Multi-factor authentication requires users to verify identity using multiple different credentials.
+A VPN creates an encrypted tunnel between a user and a server to secure internet communications.
+Threat intelligence involves collecting and analyzing information about potential or current cyberattacks.
+Intrusion detection systems monitor network traffic for signs of malicious activity.
+A SIEM system aggregates and analyzes security events from multiple sources for threat detection.
+Malware is software designed to disrupt, damage, or gain unauthorized access to computer systems.
+Ransomware encrypts a victim's files and demands payment for the decryption key.
+Phishing attacks trick users into revealing sensitive information by impersonating trusted entities.
+API security involves protecting application programming interfaces from exploitation and data breaches.
+Rate limiting restricts the number of requests a client can make to an API within a time period.
+Input validation ensures that data provided by users meets expected format and content requirements.
+Sandboxing isolates running programs to prevent them from harming the host system.
+The principle of least privilege restricts users and processes to only the access they need.
+Python is a high-level programming language known for its simplicity and large ecosystem.
+JavaScript is the primary programming language for web development and runs in browsers.
+React is a JavaScript library for building user interfaces using reusable components.
+FastAPI is a modern Python web framework for building APIs with automatic documentation.
+Docker containers package an application and its dependencies into a portable, isolated environment.
+Git is a distributed version control system that tracks changes to source code over time.
+REST is an architectural style for designing networked applications using HTTP methods.
+GraphQL is a query language for APIs that allows clients to request exactly the data they need.
+WebSockets enable real-time bidirectional communication between a client and server.
+Databases store and organize data for efficient retrieval and manipulation.
+SQL databases use structured query language and organize data in related tables.
+NoSQL databases offer flexible schemas and are optimized for specific data models.
+Redis is an in-memory data structure store used as a cache, database, and message broker.
+PostgreSQL is an advanced open-source relational database system.
+MongoDB is a document-oriented NoSQL database that stores data in flexible JSON-like documents.
+An API gateway manages, routes, and secures API requests between clients and microservices.
+Microservices architecture divides an application into small, independently deployable services.
+Kubernetes orchestrates containerized applications for deployment, scaling, and management.
+Continuous integration automatically builds and tests code changes when they are committed.
+Continuous deployment automatically deploys code to production after passing automated tests.
+A load balancer distributes network traffic across multiple servers to ensure reliability and performance.
+Caching stores frequently accessed data in fast memory to reduce latency and server load.
+Content delivery networks distribute content across geographically dispersed servers for faster delivery.
+Cloud computing provides on-demand access to computing resources over the internet.
+Serverless computing runs code in response to events without managing server infrastructure.
+Infrastructure as code manages and provisions computing resources using machine-readable configuration files.
+Observability involves collecting metrics, logs, and traces to understand the behavior of a system.

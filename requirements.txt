@@ -1,0 +1,59 @@
+# ============================================================
+# AGI Agent System — Python Dependencies
+# Optimized for: Ryzen 5 3600X + GTX 1050 Ti (4GB VRAM)
+# CUDA: 11.8 | Python: 3.10+
+# ============================================================
+
+# --- Core Deep Learning ---
+torch==2.2.0
+torchvision==0.17.0
+torchaudio==2.2.0
+
+# --- Transformers & Hugging Face ---
+transformers==4.40.0
+datasets==2.19.0
+tokenizers==0.19.1
+accelerate==0.30.0
+huggingface-hub==0.23.0
+
+# --- GPU Optimization (for GTX 1050 Ti) ---
+bitsandbytes==0.43.1
+peft==0.10.0
+
+# --- Vector Memory (FAISS) ---
+faiss-cpu==1.8.0
+sentence-transformers==2.7.0
+
+# --- Agent Framework ---
+langchain==0.1.20
+langchain-community==0.0.38
+
+# --- Backend API ---
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+aiofiles==23.2.1
+pydantic==2.7.0
+python-dotenv==1.0.1
+
+# --- Security ---
+slowapi==0.1.9
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# --- Multi-Modal ---
+openai-whisper==20231117
+Pillow==10.3.0
+open_clip_torch==2.24.0
+
+# --- Tools ---
+duckduckgo-search==6.1.7
+requests==2.31.0
+beautifulsoup4==4.12.3
+
+# --- Utilities ---
+numpy==1.26.4
+psutil==5.9.8
+loguru==0.7.2
+rich==13.7.1
+tqdm==4.66.4
